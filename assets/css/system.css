@@ -303,6 +303,9 @@ body.booting #veil{opacity:1}
 .site-header.stuck{box-shadow:var(--sh-1)}
 .hdr{display:flex;align-items:center;justify-content:space-between;gap:var(--s5);min-height:var(--nav-h)}
 .brand{display:flex;align-items:center;gap:12px;flex:none}
+.brand__logo-img{height:34px;width:auto;display:block;transition:transform var(--d2) var(--e-out)}
+.brand:hover .brand__logo-img{transform:scale(1.03)}
+.foot-brand .brand__logo-img{height:44px}
 .brand__mark{width:44px;height:44px;border-radius:50%;flex:none;display:block;overflow:hidden;
   background:var(--white);box-shadow:0 0 0 1px var(--line),0 3px 10px -3px rgba(80,20,55,.28);
   transition:box-shadow var(--d2) var(--e-out),transform var(--d2) var(--e-out)}
