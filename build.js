@@ -161,7 +161,6 @@ function header(active) {
   }).join('');
 
   return `
-<div class="concept-note">Concept redesign · unaffiliated with any party or office · photography from the official ktramarao.com media library · figures illustrative</div>
 
 <div class="topbar"><div class="wrap topbar__in">
   <span>Camp Office, Banjara Hills · <a href="tel:+914023555798">${SITE.phone}</a></span>
